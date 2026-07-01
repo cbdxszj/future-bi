@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime data
+app/*.db
+app/*.db-*
+superset-platform/data/uploads/*
+!superset-platform/data/uploads/.gitkeep
+
+# Docker/local environment
+.env
+*.log
+work/
