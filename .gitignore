@@ -11,5 +11,11 @@ superset-platform/data/uploads/*
 
 # Docker/local environment
 .env
+.env.local
 *.log
 work/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
